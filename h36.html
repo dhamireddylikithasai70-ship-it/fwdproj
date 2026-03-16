@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+ <html lang = "en">
+    <head>
+        <title>callback mechanism</title>
+        
+    </head>
+ <body>
+    <script>
+      let count = 0;
+ let id = setInterval(()=>{
+    count++;
+    console.log(count);
+    if(count === 2)
+    clearTimeout(id2);
+    if(count === 10){
+        let mes = prompt("Enter stop to stop the counter");
+        if(mes === "stop"){
+        clearInterval(id);
+        console.log("Counter Stopped");
+        }
+    }
+ },1000);
+  let id2 =setTimeout(()=>{
+        console.log("Good Afternoon");
+ },3000);
+</script>
+ </body>
+ </html>

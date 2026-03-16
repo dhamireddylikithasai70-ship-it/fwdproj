@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background: url("https://i.pinimg.com/1200x/81/e7/61/81e7612feb580314b01cbce6f907c0b8.jpg") no-repeat center center fixed;
+            background-size: cover;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .form-container{
+            background: rgba(255,255,255,0.9);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            width: 350px;
+        }
+
+        h2{
+            text-align:center;
+   
+            margin-bottom: 20px;
+        }
+
+        label{
+            display:block;
+            margin-top: 10px;
+            font-weight:bold;
+        }
+
+        input{
+            width:100%;
+            padding:10px;
+            margin-top:5px;
+            border-radius:8px;
+            border:1px solid #ccc;
+            box-sizing:border-box;
+        }
+
+        button{
+            width:100%;
+            padding:10px;
+            margin-top:20px;
+            background: black;
+            color:white;
+            border:none;
+            border-radius:8px;
+            font-size:16px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#4b0082;
+        }
+
+        .links{
+            margin-top:15px;
+            text-align:center;
+        }
+
+        .links a{
+            color: black;
+            text-decoration:none;
+        }
+
+        .links a:hover{
+            text-decoration:underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Login</h2>
+    <form action="#" method="post">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+
+        <button type="submit">Login</button>
+    </form>
+    <div class="links">
+        <p>Don't have an account? <a href="sign.html">Sign Up</a></p>
+    </div>
+</div>
+
+</body>
+</html>

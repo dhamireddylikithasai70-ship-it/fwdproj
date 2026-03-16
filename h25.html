@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Button Click</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      margin-top: 100px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin: 5px;
+      cursor: pointer;
+    }
+
+    #msg {
+      font-size: 20px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>My First JavaScript</h1>
+
+  <button onclick="showMessage()">Show Message</button>
+  <button onclick="changeColor()">Change Text Color</button>
+  <button onclick="changeBackground()">Change Background</button>
+  <button onclick="showTime()">Show Time</button>
+  <button onclick="resetPage()">Reset</button>
+
+  <p id="msg"></p>
+
+  <script>
+    function showMessage() {
+      document.getElementById("msg").textContent = "Hello! You clicked the button 😄";
+    }
+
+    function changeColor() {
+      document.getElementById("msg").style.color = "blue";
+    }
+
+    function changeBackground() {
+      document.body.style.backgroundColor = "lightyellow";
+    }
+
+    function showTime() {
+      let now = new Date();
+      document.getElementById("msg").textContent = "Current Time: " + now;
+    }
+
+    function resetPage() {
+      document.getElementById("msg").textContent = "";
+      document.getElementById("msg").style.color = "black";
+      document.body.style.backgroundColor = "white";
+    }
+  </script>
+
+</body>
+</html>

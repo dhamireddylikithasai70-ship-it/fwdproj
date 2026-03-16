@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body>
+        <script>
+            let list=[12,34,59];
+            let result=list.map((num)=>
+        {
+            return num+10
+        });
+        console.log(result);
+        let list1=[1,2,3,4,5];
+        let double= list1.map((num)=>num*2);
+        console.log(double)     
+        let product=[
+            {name:"pen",price:10},
+            {name:"book",price:120},
+             {name:"bag",price:900},
+        ];
+        let prices=product.map(product=>product.price);
+        console.log(prices);
+        let marks=[99,89,97,98];
+        let gmarks=marks.map((mark)=>mark+5);
+        console.log(gmarks);
+        let pnames = product.map((item)=>item.name.toUpperCase());
+        console.log(pnames);
+       let names = ["mmm","sss","nnn"];
+let nnames = names.map((n)=>n.toUpperCase());
+console.log(nnames);
+        //filter method
+        let nums=[1,2,3,4,5,6,7,8,9,10];
+        let even =nums.filter((n)=>n%2===0);
+        console.log(even);
+        let big=[20,30,40,56,78,93,23];
+        let big1=big.filter(n=>n>30);
+        console.log(big1);
+         </script>
+    </body>
+</html>

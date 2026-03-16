@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>document</title>
+    <style>
+      body{
+        background:linear-gradient(to top, red,white);
+        margin:0;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        font-size: 35px;
+        height:100vh;
+        font-weight:bold;
+        color:black;
+      }
+      label{
+        font-size: 80px;
+        padding:10px;
+
+      }
+      button{
+        border-radius: 10px;
+        width: 80px;
+        height:30px;
+        margin:10px;
+        font-family:georgia,serif;
+        font-weight:bold;
+        color:black;
+        background-color:pink;
+        transition:all 0.3s ease;
+      }
+      button:hover{
+        transform:scale(1,2);
+        box-shadow:2px 2px 2px gray;
+
+      }
+    </style>
+    </head>
+    <body>
+
+       <h1> counter</h1>
+       <label id="number">0</label>
+       <div>
+        <button id="raise">Raise </button>
+        <button id="clear">clear</button>
+        <button id="down">down</button>
+       </div>
+       <h4 id="message"></h4>
+
+       <script>
+        const labelValue = document.getElementById("number");
+        const raiseButton = document.getElementById("raise");
+        const clearButton = document.getElementById("clear");
+        const downButton = document.getElementById("down");
+      message = document.getElementById("message");
+        let count=0;
+        raiseButton.onclick = function(){
+          count++;
+          labelValue.textContent = count;
+          message.textContent = "Count raised!";
+
+        }
+        clearButton.onclick = function(){
+          count=0;
+          labelValue.textContent = count;
+          message.textContent = "Count cleared!";
+
+        }
+        downButton.onclick = function(){
+          count--;
+          labelValue.textContent = count;
+          message.textContent = "Count down!";
+        }
+       </script>
+    </body>
+</html>

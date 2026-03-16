@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced CSS Animations</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(to left, #667eea, #764ba2);
+        text-align: center;
+    }
+                   
+    .main{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+
+    h1{
+        transition: all 0.3s ease;
+    }
+
+    h1:hover{
+        transform: translate(5px,5px);
+        box-shadow: 6px 6px 10px red;
+    }
+
+    .card{
+        width: 260px;
+        background: linear-gradient(to right, yellow, #01651c);
+        border-radius: 25px;
+        padding: 20px;
+        border: 5px solid skyblue;
+        transition: all 0.5s ease-in;
+        color: white;
+    }
+
+    .card h2 {
+        margin-top: 0;
+    }
+
+    .card button{
+        border-radius: 15px;
+        padding: 10px;
+        background-color: skyblue;
+        color: green;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande';
+        border: none;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .card button:hover{
+        background-color: purple;
+        color: white;
+    }
+
+    .card:hover{
+        transform: translate(5px,-5px);
+        box-shadow: 5px 5px 10px green;
+    }
+   
+.slide-card {
+    transform: translateX(-100%);
+    animation: slidIn 2s ease forwards;
+}
+
+@keyframes slidIn {
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+
+
+    .bounce-card{
+        animation: bounce 1s ease-in-out infinite alternate;
+    }
+
+    @keyframes bounce{
+        0%{
+            transform: translateY(0);
+        }
+        100%{
+            transform: translateY(-20px);
+        }
+    }
+
+    .rotate-card{
+        animation: rotate 5s ease-out infinite;
+    }
+    .pulse-card {
+    animation: pulse 3s ease-in-out infinite;
+}
+.loader{
+    height: 50px;
+    width: 50px;
+    border: 5px solid rgb(55, 243, 74);
+    border-radius: 50%;
+    margin: auto;
+    border-top: 5px solid rgb(35, 31, 9);
+    animation: spin 1s ease infinite;
+}
+@keyframe spin{
+    from{
+        transform: rotate(0deg);
+    }
+    from{
+        transform: rotate(360deg);
+    }
+}
+@keyframe pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+    @keyframes rotate{
+        from{
+            transform: rotate(0deg);
+        }
+        to{
+            transform: rotate(360deg);
+        }
+    }
+
+</style>
+<body>
+<h1>
+    Animation Examples
+</h1>
+<div class="main">
+    <div class="card slide-card">
+        <h2>Slide Card</h2>
+        <button>Click Me</button>
+    </div>
+    <div class="card bounce-card">
+        <h2>Bounce Card</h2>
+        <button>Click Me</button>
+    </div>
+    <div class="card rotate-card">
+        <h2>Rotate Card</h2>
+        <button>Click Me</button>
+    </div>
+     <div class="card pulse-card">
+        <h2>Pulse Card</h2>
+        <button>Click Me</button>
+    </div>
+    <div class="card">
+        <div class="loader"></div>
+        <h2>loader Card</h2>
+        <button>Click Me</button>
+    </div>
+</div>
+</body>
+</html>

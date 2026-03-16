@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tourist Places Website</title>
+  <link rel="stylesheet" href="i1.css">
+</head>
+
+<body>
+<div id="loginPopup" class="popup">
+
+  <div class="popup-content">
+    <span class="close" onclick="closeLogin()">×</span>
+
+    <h2>Login</h2>
+
+    <input type="email" id="email" placeholder="Enter email">
+    <input type="password" id="password" placeholder="Enter password">
+
+    <div class="links">
+        <p>Don't have an account? <a href="sign.html">Sign Up</a></p>
+    </div>
+
+  </div>
+
+</div>
+<div id="signupPopup" class="popup">
+
+  <div class="popup-content">
+    <span class="close" onclick="closeSignup()">×</span>
+
+    <h2>Sign Up</h2>
+
+    <input type="text" id="name" placeholder="Enter your name">
+    <input type="email" id="signupEmail" placeholder="Enter your email">
+    <input type="password" id="signupPassword" placeholder="Create password">
+
+    <button onclick="signupUser()">Create Account</button>
+
+  </div>
+
+</div>
+  <header class="head">
+
+    <!-- Navbar -->
+    <div class="navbar">
+
+      <div class="logo">
+        <h1>🌍 Around the Globe – classic and global in scope.🌍</h1>
+      </div>
+
+      <nav class="menu">
+        <a href="i1.html">Home</a>
+        <a href="i2.html">Tourist Places</a>
+       
+        <a href="i4.html">Contact</a>
+        <a href="i5.html">Help</a>
+      </nav>
+<input type="text" id="searchInput" placeholder="Search places..." onkeyup="searchPlaces()">
+      <div class="top">
+        <a href="#" class="login" onclick="openLogin()">Login</a>
+        <a href="#" class="signup" onclick="openSignup()">Sign Up</a>
+      </div>
+
+    </div>
+
+    <!-- Center Content -->
+    <div class="content">
+      <h4>DISCOVER THE BEAUTIFUL WORLD</h4>
+
+      <h1>TOURIST PLACES</h1>
+
+      <p>
+        Explore the most beautiful and exciting tourist destinations around the globe.
+        From stunning beaches to vibrant cities, we have it all covered.
+      </p>
+
+      <a href="i2.html" class="btn">DISCOVER NOW</a>
+    </div>
+
+  </header>
+
+
+<main>
+<h1 style="text-align:center;margin-top:40px;">
+Popular Travel Destinations
+</h1>
+  <div class="cards-container">
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/66/bc/8e/66bc8ea46268f6d436f41e33796c7a44.jpg" alt="Dubai">
+      <div class="card-content">
+        <h2>Dubai</h2>
+        <p>Luxury city with skyscrapers and desert safari.</p>
+        <button onclick="openPage('Dubai')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/21/06/55/2106558ee01ba951864f63464573f2b2.jpg" alt="Paris">
+      <div class="card-content">
+        <h2>Paris</h2>
+        <p>Home of Eiffel Tower and romantic streets.</p>
+        <button onclick="openPage('Paris')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/55/c4/72/55c4725316b88a2d23cf81bb484135d9.jpg" alt="Tokyo">
+      <div class="card-content">
+        <h2>Tokyo</h2>
+        <p>Modern city blending tradition and technology.</p>
+        <button onclick="openPage('Tokyo')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/29/7d/46/297d4615eaef59957f7e5e8c45e8ff43.jpg" alt="London">
+      <div class="card-content">
+        <h2>London</h2>
+        <p>Historic landmarks and royal culture.</p>
+        <button onclick="openPage('London')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/d5/bd/58/d5bd58588dd4d10382a0b4d8445bf283.jpg" alt="New York">
+      <div class="card-content">
+        <h2>New York</h2>
+        <p>The city that never sleeps.</p>
+        <button onclick="openPage('New York')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/73/91/38/739138c1766031d708c9677a5f020fcc.jpg" alt="Singapore">
+      <div class="card-content">
+        <h2>Singapore</h2>
+        <p>Clean, green and futuristic city.</p>
+        <button onclick="openPage('Singapore')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/67/f9/bf/67f9bf0922991770818b088485fe353f.jpg" alt="Rome">
+      <div class="card-content">
+        <h2>Rome</h2>
+        <p>Ancient history and beautiful architecture.</p>
+        <button onclick="openPage('Rome')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/c2/26/e3/c226e3fad5203d336453d9cf0b6d3b0c.jpg" alt="Switzerland">
+      <div class="card-content">
+        <h2>Switzerland</h2>
+        <p>Snowy mountains and scenic beauty.</p>
+        <button onclick="openPage('Switzerland')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/2d/bd/3e/2dbd3e8fb73e347212fa0191fa2e99b5.jpg" alt="Maldives">
+      <div class="card-content">
+        <h2>Maldives</h2>
+        <p>Crystal clear beaches and luxury resorts.</p>
+        <button onclick="openPage('Maldives')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/7f/7e/a1/7f7ea1ab4e73088d97536b754c4da7cd.jpg" alt="Bali">
+      <div class="card-content">
+        <h2>Bali</h2>
+        <p>Island paradise with temples and waterfalls.</p>
+        <button onclick="openPage('Bali')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/f0/16/1e/f0161e6fed31ede16218751fdfb988ca.jpg" alt="Thailand">
+      <div class="card-content">
+        <h2>Thailand</h2>
+        <p>Famous for beaches and vibrant nightlife.</p>
+        <button onclick="openPage('Thailand')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/0e/56/15/0e5615c79628a17f86b25bc805b63167.jpg" alt="Agra">
+      <div class="card-content">
+        <h2>Agra</h2>
+        <p>Home of the Taj Mahal.</p>
+        <button onclick="openPage('Agra')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/2d/d9/61/2dd9618d38379eb82ce6dcbdd5788493.jpg" alt="Kerala">
+      <div class="card-content">
+        <h2>Kerala</h2>
+        <p>God’s own country with backwaters.</p>
+        <button onclick="openPage('Kerala')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/0b/14/b2/0b14b263038ad8d42e722f649b6dca23.jpg" alt="Manali">
+      <div class="card-content">
+        <h2>Manali</h2>
+        <p>Snow mountains and adventure sports.</p>
+        <button onclick="openPage('Manali')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.qWz-luJCpSAIOp0t9doRSwHaEK?w=1920&h=1080&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Jaipur">
+      <div class="card-content">
+        <h2>Jaipur</h2>
+        <p>The pink city of India.</p>
+        <button onclick="openPage('Jaipur')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/d5/2e/cf/d52ecfd45a5e7e8b8c05c8638375b72c.jpg" alt="Kashmir">
+      <div class="card-content">
+        <h2>Kashmir</h2>
+        <p>Paradise on Earth with scenic valleys.</p>
+        <button onclick="openPage('Kashmir')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/f5/95/2f/f5952fd3ac101bfbc21320b4110c3a6a.jpg" alt="Ladakh">
+      <div class="card-content">
+        <h2>Ladakh</h2>
+        <p>High mountains and stunning landscapes.</p>
+        <button onclick="openPage('Ladakh')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/e0/e9/d9/e0e9d93196c666cd478201ccb04c5e65.jpg" alt="Ooty">
+      <div class="card-content">
+        <h2>Ooty</h2>
+        <p>Beautiful hill station with cool climate.</p>
+        <button onclick="openPage('Ooty')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/55/9e/00/559e007dd6d1899a3f08e6872b6ca826.jpg" alt="Mysore">
+      <div class="card-content">
+        <h2>Mysore</h2>
+        <p>Royal palaces and heritage beauty.</p>
+        <button onclick="openPage('Mysore')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/b7/22/99/b72299e634ba3c07d47a1b0ab3628c75.jpg" alt="Kodaikanal">
+      <div class="card-content">
+        <h2>Kodaikanal</h2>
+        <p>Princess of hill stations.</p>
+        <button onclick="openPage('Kodaikanal')">View ></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/d9/ad/59/d9ad5911ab6b224a94af3823bc508d0d.jpg" alt="Goa">
+      <div class="card-content">
+        <h2>Goa</h2>
+        <p>India's favorite beach destination.</p>
+        <button onclick="openPage('Goa')">View ></button>
+      </div>
+    </div>
+
+  </div>
+</main>
+<script>
+function openPage(place) {
+    localStorage.setItem("selectedPlace", place);
+    window.location.href = "i2.html";
+}
+</script>
+ <!-- WHY US -->
+<section class="why">
+  <h2>Why Choose Us?</h2>
+  <div class="why-container">
+    <div>✔ Best Global Destinations</div>
+    <div>✔ Affordable Packages</div>
+    <div>✔ 24/7 Customer Support</div>
+    <div>✔ Trusted by Thousands</div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+  <h2>What Travelers Say</h2>
+  <div class="review-container">
+    <div class="review-card">
+      <p>"Amazing experience in Paris!"</p>
+      <h4>- Priya</h4>
+    </div>
+    <div class="review-card">
+      <p>"Dubai trip was unforgettable!"</p>
+      <h4>- Rahul</h4>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-content">
+    <div>
+      <h3>Contact</h3>
+      <p>Email: support@aroundtheglobe.com</p>
+      <p>Phone: +91 98765 43210</p>
+    </div>
+    <div>
+      <h3>Follow Us</h3>
+      <p>Facebook | Instagram | Twitter</p>
+    </div>
+  </div>
+  <p class="copy">© 2026 Around the Globe</p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+
+const words = [
+"Discover The Beautiful World 🌍",
+"Explore Dream Destinations ✈",
+"Travel Beyond Limits 🌎"
+];
+
+let i=0,j=0,currentWord="",isDeleting=false;
+
+function type(){
+currentWord=words[i];
+document.getElementById("typing").textContent=
+currentWord.substring(0,isDeleting?j--:j++);
+
+if(!isDeleting && j===currentWord.length){
+isDeleting=true;
+setTimeout(type,1000);
+return;
+}
+if(isDeleting && j===0){
+isDeleting=false;
+i=(i+1)%words.length;
+}
+setTimeout(type,isDeleting?50:100);
+}
+type();
+
+const counters=document.querySelectorAll('.count');
+counters.forEach(counter=>{
+const update=()=>{
+const target=+counter.getAttribute('data-target');
+const c=+counter.innerText;
+const inc=target/200;
+if(c<target){
+counter.innerText=Math.ceil(c+inc);
+setTimeout(update,10);
+}else{
+counter.innerText=target;
+}
+}
+update();
+});
+
+function searchPlace(){
+let input=document.getElementById("searchInput").value.toLowerCase();
+let cards=document.getElementsByClassName("card");
+for(let i=0;i<cards.length;i++){
+let title=cards[i].getElementsByTagName("h3")[0].innerText.toLowerCase();
+cards[i].style.display=title.includes(input)?"block":"none";
+}
+}
+
+function openSignup(){
+document.getElementById("signupPopup").style.display="flex";
+}
+
+function closeSignup(){
+document.getElementById("signupPopup").style.display="none";
+}
+
+function signupUser(){
+
+let name=document.getElementById("name").value;
+let email=document.getElementById("signupEmail").value;
+
+localStorage.setItem("username",name);
+localStorage.setItem("userEmail",email);
+
+document.getElementById("signupPopup").style.display="none";
+
+document.getElementById("userDisplay").innerHTML="Welcome "+name;
+
+}
+// open page when clicking view
+function openPage(place) {
+  localStorage.setItem("selectedPlace", place);
+  window.location.href = "i2.html";
+}
+
+// SEARCH FUNCTION
+function searchPlaces() {
+  let input = document.getElementById("searchInput").value.toLowerCase();
+  let cards = document.getElementsByClassName("card");
+
+  for (let i = 0; i < cards.length; i++) {
+
+    let title = cards[i].getElementsByTagName("h2")[0].innerText.toLowerCase();
+
+    if (title.includes(input)) {
+      cards[i].style.display = "block";
+    } else {
+      cards[i].style.display = "none";
+    }
+
+  }
+}
+
+function openLogin(){
+document.getElementById("loginPopup").style.display="flex";
+}
+
+function closeLogin(){
+document.getElementById("loginPopup").style.display="none";
+}
+
+function loginUser(){
+
+let email=document.getElementById("email").value;
+
+localStorage.setItem("userEmail",email);
+
+document.getElementById("loginPopup").style.display="none";
+
+document.getElementById("userDisplay").innerHTML="Welcome "+email;
+
+}
+</script>
+
+</body>
+</html>

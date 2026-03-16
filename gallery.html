@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations Explorer - Around the Globe</title>
+  <link rel="stylesheet" href="i1.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      margin: 0;
+    }
+
+    header .navbar .menu a.active {
+      color: #3498db;
+      font-weight: bold;
+    }
+
+    h1 {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .cards-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      width: 280px;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card-content h2 {
+      margin: 0 0 10px 0;
+      font-size: 20px;
+      color: #333;
+    }
+
+    .card-content p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .card-content button {
+      margin-top: 10px;
+      padding: 8px 12px;
+      border: none;
+      background-color: #3498db;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .card-content button:hover {
+      background-color: #2980b9;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="head">
+    <div class="navbar">
+      <div class="logo">
+        <h1>🌍 Around the Globe</h1>
+      </div>
+      <nav class="menu">
+        <a href="i1.html">Home</a>
+        <a href="i2.html">Tourist Places</a>
+        <a href="destinations.html" class="active">Destinations</a>
+        <a href="i4.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Destinations Explorer</h1>
+
+    <div class="cards-container">
+      <div class="card" onclick="showInfo('Dubai')">
+        <img src="images/dubai.jpg" alt="Dubai">
+        <div class="card-content">
+          <h2>Dubai</h2>
+          <p>Experience luxury, desert safaris, and the tallest skyscrapers in the world.</p>
+          <button>Learn More</button>
+        </div>
+      </div>
+
+      <div class="card" onclick="showInfo('Paris')">
+        <img src="images/paris.jpg" alt="Paris">
+        <div class="card-content">
+          <h2>Paris</h2>
+          <p>The city of love, famous for Eiffel Tower, museums, and exquisite cuisine.</p>
+          <button>Learn More</button>
+        </div>
+      </div>
+
+      <div class="card" onclick="showInfo('Tokyo')">
+        <img src="images/tokyo.jpg" alt="Tokyo">
+        <div class="card-content">
+          <h2>Tokyo</h2>
+          <p>A futuristic city blending tradition and technology with amazing food and culture.</p>
+          <button>Learn More</button>
+        </div>
+      </div>
+
+      <div class="card" onclick="showInfo('London')">
+        <img src="images/london.jpg" alt="London">
+        <div class="card-content">
+          <h2>London</h2>
+          <p>Historic landmarks, vibrant nightlife, and iconic culture in the heart of UK.</p>
+          <button>Learn More</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-bottom">© 2026 Around the Globe. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function showInfo(city) {
+      alert("You clicked on " + city + "! Soon, more info will be added here.");
+    }
+  </script>
+</body>
+</html>

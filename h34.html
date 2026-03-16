@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>LocalStorage</title>
+</head>
+<body>
+
+<script>
+
+    // Store simple values
+    localStorage.setItem("name", "likitha");
+    localStorage.setItem("id", JSON.stringify(8917));
+    localStorage.setItem("city", "hyderabad");
+
+    // Store array
+    let products = ["mobile", "tv", "laptop"];
+    localStorage.setItem("products_list", JSON.stringify(products));
+
+    // Store object
+    let students = {
+        name: "likitha",
+        rollno: 19,
+        percentage: 94,
+    };
+    localStorage.setItem("student_object", JSON.stringify(students));
+
+    // Get data
+    console.log(localStorage.getItem("name"));
+    console.log(JSON.parse(localStorage.getItem("id")));
+    console.log(JSON.parse(localStorage.getItem("products_list")));
+    console.log(JSON.parse(localStorage.getItem("student_object")));
+
+</script>
+
+</body>
+</html>

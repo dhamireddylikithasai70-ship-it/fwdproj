@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tourist Places</title>
+<link rel="stylesheet" href="h41.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+
+<div class="logo">
+<h1>🌍 Around the Globe 🌍</h1>
+</div>
+
+<nav class="menu">
+<a href="#">Home</a>
+<a href="#">Tourist Places</a>
+<a href="#">Contact</a>
+<a href="#">Help</a>
+</nav>
+
+<input type="text" id="searchInput" placeholder="Search places..." onkeyup="searchPlaces()">
+
+</div>
+
+
+<h1 class="title">🌍 Top Tourist Places 🌍</h1>
+
+
+<h2 class="section">International Places</h2>
+
+<div class="places">
+
+<!-- 1 -->
+<div class="box" onclick="showTravel('Paris')">
+<img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34">
+<h3>Paris</h3>
+<p><b>Country:</b> France</p>
+
+<div class="budget-info">
+
+<p><b>Days:</b> 4</p>
+<p><b>Budget:</b> ₹4,00,000</p>
+
+<p><b>Places to Visit</b></p>
+<ul>
+<li>Eiffel Tower</li>
+<li>Louvre Museum</li>
+<li>Seine River Cruise</li>
+<li>Notre Dame</li>
+</ul>
+
+</div>
+</div>
+
+
+<!-- 2 -->
+<div class="box" onclick="showTravel('London')">
+<img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad">
+<h3>London</h3>
+
+<p><b>Country:</b> United Kingdom</p>
+
+<div class="budget-info">
+
+<p><b>Days:</b> 5</p>
+<p><b>Budget:</b> ₹4,50,000</p>
+
+<ul>
+<li>Big Ben</li>
+<li>Buckingham Palace</li>
+<li>London Eye</li>
+<li>Tower Bridge</li>
+</ul>
+
+</div>
+</div>
+
+
+<!-- 3 -->
+<div class="box" onclick="showTravel('New York')">
+<img src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59">
+<h3>New York</h3>
+
+<p><b>Country:</b> USA</p>
+
+<div class="budget-info">
+
+<p><b>Days:</b> 5</p>
+<p><b>Budget:</b> ₹5,00,000</p>
+
+<ul>
+<li>Statue of Liberty</li>
+<li>Times Square</li>
+<li>Central Park</li>
+<li>Brooklyn Bridge</li>
+</ul>
+
+</div>
+</div>
+
+
+<!-- 4 -->
+<div class="box">
+<img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26">
+<h3>Tokyo</h3>
+
+<p><b>Country:</b> Japan</p>
+
+<div class="budget-info">
+
+<p><b>Days:</b> 6</p>
+<p><b>Budget:</b> ₹5,50,000</p>
+
+<ul>
+<li>Tokyo Tower</li>
+<li>Shibuya Crossing</li>
+<li>Meiji Shrine</li>
+<li>Akihabara</li>
+</ul>
+
+</div>
+</div>
+
+
+<!-- 5 -->
+<div class="box">
+<img src="https://images.unsplash.com/photo-1518684079-3c830dcef090">
+<h3>Dubai</h3>
+
+<p><b>Country:</b> UAE</p>
+
+<div class="budget-info">
+
+<p><b>Days:</b> 5</p>
+<p><b>Budget:</b> ₹4,50,000</p>
+
+<ul>
+<li>Burj Khalifa</li>
+<li>Dubai Mall</li>
+<li>Desert Safari</li>
+<li>Palm Jumeirah</li>
+</ul>
+
+</div>
+</div>
+
+
+<!-- 6 -->
+<div class="box">
+<img src="https://images.unsplash.com/photo-1526481280691-3c469a3c59c6">
+<h3>Rome</h3>
+
+<p><b>Country:</b> Italy</p>
+
+<div class="budget-info">
+
+<p><b>Days:</b> 4</p>
+<p><b>Budget:</b> ₹4,00,000</p>
+
+<ul>
+<li>Colosseum</li>
+<li>Vatican City</li>
+<li>Trevi Fountain</li>
+<li>Roman Forum</li>
+</ul>
+
+</div>
+</div>
+
+<!-- ADDING MORE COUNTRIES -->
+<div class="box"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"><h3>Switzerland</h3><p><b>Country:</b> Switzerland</p></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"><h3>Maldives</h3><p><b>Country:</b> Maldives</p></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1496939376851-89342e90adcd"><h3>Singapore</h3><p><b>Country:</b> Singapore</p></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1518546305927-5a555bb7020d"><h3>Bali</h3><p><b>Country:</b> Indonesia</p></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1505765050516-f72dcac9c60c"><h3>Thailand</h3><p><b>Country:</b> Thailand</p></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7"><h3>Australia</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade"><h3>Canada</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429"><h3>Germany</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad"><h3>Spain</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1505765050516-f72dcac9c60c"><h3>Greece</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d"><h3>Netherlands</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1"><h3>China</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1482192596544-9eb780fc7f66"><h3>Brazil</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba"><h3>Turkey</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429"><h3>Egypt</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7"><h3>Mexico</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade"><h3>Norway</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1482192596544-9eb780fc7f66"><h3>Finland</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1518546305927-5a555bb7020d"><h3>Vietnam</h3></div>
+
+</div>
+
+
+<h2 class="section">Domestic Places (India)</h2>
+
+<div class="places">
+
+<div class="box"><img src="https://images.unsplash.com/photo-1564507592333-c60657eea523"><h3>Agra</h3><p>Taj Mahal</p></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944"><h3>Kerala</h3><p>Backwaters</p></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23"><h3>Manali</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09c"><h3>Jaipur</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1627894483216-2138af692e32"><h3>Kashmir</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1614094082869-cd4e4b2905c7"><h3>Ladakh</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1589881133595-a3c085cb731d"><h3>Ooty</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1627894483216-2138af692e32"><h3>Mysore</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1627894483216-2138af692e32"><h3>Kodaikanal</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1597074866923-dc0589150358"><h3>Goa</h3></div>
+
+<!-- add more -->
+<div class="box"><img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944"><h3>Darjeeling</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23"><h3>Shimla</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1564507592333-c60657eea523"><h3>Varanasi</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1589881133595-a3c085cb731d"><h3>Coorg</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09c"><h3>Udaipur</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1614094082869-cd4e4b2905c7"><h3>Rishikesh</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1597074866923-dc0589150358"><h3>Pondicherry</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944"><h3>Hampi</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23"><h3>Andaman</h3></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1564507592333-c60657eea523"><h3>Amritsar</h3></div>
+
+</div>
+
+
+<script>
+    function searchPlaces(){
+
+let input=document.getElementById("searchInput").value.toLowerCase();
+
+let places=document.getElementsByClassName("box");
+
+for(let i=0;i<places.length;i++){
+
+let title=places[i].getElementsByTagName("h3")[0].innerText.toLowerCase();
+
+if(title.includes(input)){
+places[i].style.display="block";
+}
+else{
+places[i].style.display="none";
+}
+
+}
+
+}
+</script>
+
+</body>
+</html>

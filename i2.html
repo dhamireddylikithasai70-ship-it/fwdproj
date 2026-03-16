@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tourist Places</title>
+    <link rel="stylesheet" href="i2.css">
+</head>
+<body>
+     <!-- Navbar -->
+    <div class="navbar">
+
+      <div class="logo">
+        <h1>🌍 Around the Globe – classic and global in scope.🌍</h1>
+      </div>
+
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="i2.html">Tourist Places</a>
+       
+        <a href="i4.html">Contact</a>
+        <a href="i5.html">Help</a>
+      </nav>
+<input type="text" id="searchInput" placeholder="Search places..." onkeyup="searchPlaces()">
+      
+
+    </div>
+
+<h1 class="title">🌍 Top Tourist Places 🌍</h1>
+
+<h2 class="section"> International Places </h2>
+
+<div class="places">
+
+    <!-- INTERNATIONAL 11 -->
+    <div class="box" onclick="showTravel('Paris')">
+        <img src="https://www.tripsavvy.com/thmb/58rv8CrGtUZgni_b5pyWQ43aI5s=/960x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-559699279-58f4f3cb5f9b582c4dfb1b29.jpg">
+        <h3>Paris</h3>
+        <p>Famous for Eiffel Tower and romantic streets.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 4</p>
+            <p><strong>Estimated Budget:</strong> ₹4,00,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Eiffel Tower</li>
+                <li>Louvre Museum</li>
+                <li>Seine River Cruise</li>
+                <li>Champs-Élysées</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('London')">
+        <img src="https://images.squarespace-cdn.com/content/v1/59485b756a4963a72a3763f1/1570751838198-WQAHIMBGOVQ4T3TKISID/visitlondon.com%252CAntoine%2BBuchet%2Bsmall.jpg?format=1000w">
+        <h3>London</h3>
+        <p>Known for Big Ben and British history.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 5</p>
+            <p><strong>Estimated Budget:</strong> ₹4,50,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Big Ben</li>
+                <li>Tower of London</li>
+                <li>London Eye</li>
+                <li>Buckingham Palace</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('New York')">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.ebgNWmXQ7GD-9BpoKhR-UAHaEK?w=3840&h=2160&rs=1&pid=ImgDetMain&o=7&rm=3">
+        <h3>New York</h3>
+        <p>City of skyscrapers and Times Square.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 5</p>
+            <p><strong>Estimated Budget:</strong> ₹5,00,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Statue of Liberty</li>
+                <li>Times Square</li>
+                <li>Central Park</li>
+                <li>Broadway Show</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('Tokyo')">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.P_BGA7PlWs19mQeeEOUgIwHaE8?rs=1&pid=ImgDetMain&o=7&rm=3">
+        <h3>Tokyo</h3>
+        <p>Technology and tradition together.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 6</p>
+            <p><strong>Estimated Budget:</strong> ₹5,50,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Shibuya Crossing</li>
+                <li>Tokyo Tower</li>
+                <li>Meiji Shrine</li>
+                <li>Akihabara</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('Dubai')">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.reOumJNn8uL0UzBJwf2E8gHaE7?w=800&h=533&rs=1&pid=ImgDetMain&o=7&rm=3">
+        <h3>Dubai</h3>
+        <p>Luxury city with Burj Khalifa.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 5</p>
+            <p><strong>Estimated Budget:</strong> ₹4,50,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Burj Khalifa</li>
+                <li>Dubai Mall</li>
+                <li>Desert Safari</li>
+                <li>Dubai Fountain</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('Rome')">
+        <img src="https://th.bing.com/th/id/R.050b225be202dfd874603cc0de67976b?rik=hfE2MbMRU796UQ&riu=http%3a%2f%2fwww.hdwallpapers.in%2fwalls%2frome-normal.jpg&ehk=UO5DzgCtZKzlWUixt7R84034Dvc%2fobnpA1pHT%2bOY258%3d&risl=&pid=ImgRaw&r=0">
+        <h3>Rome</h3>
+        <p>Historic city with Colosseum.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 4</p>
+            <p><strong>Estimated Budget:</strong> ₹4,00,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Colosseum</li>
+                <li>Vatican City</li>
+                <li>Trevi Fountain</li>
+                <li>Roman Forum</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('Switzerland')">
+        <img src="https://www.travelandleisure.com/thmb/JnzsGGLOaWD626-DtH-m14byvFE=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/TAL-oeschinensee-PLACESSWITZERLAND1023-e079f30e7792483aa5d7865fad1369b3.jpg">
+        <h3>Switzerland</h3>
+        <p>Snow mountains and scenic views.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 7</p>
+            <p><strong>Estimated Budget:</strong> ₹6,00,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Jungfrau Region</li>
+                <li>Lake Geneva</li>
+                <li>Swiss Alps</li>
+                <li>Chillon Castle</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('Maldives')">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.M8TH4kUaeb4Z-Ve1lfeRkQHaE7?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3">
+        <h3>Maldives</h3>
+        <p>Crystal water and water villas.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 5</p>
+            <p><strong>Estimated Budget:</strong> ₹5,00,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Overwater Bungalows</li>
+                <li>Snorkeling</li>
+                <li>Sunset Cruise</li>
+                <li>Private Beach</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('Singapore')">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.d4BXWuPhEaobxhJHDsmpfgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3">
+        <h3>Singapore</h3>
+        <p>Modern city with Marina Bay Sands.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 4</p>
+            <p><strong>Estimated Budget:</strong> ₹4,00,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Marina Bay Sands</li>
+                <li>Gardens by the Bay</li>
+                <li>Sentosa Island</li>
+                <li>Singapore Zoo</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('Bali')">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.OtdxODzCmzxwS94mzylbTAHaE6?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3">
+        <h3>Bali</h3>
+        <p>Peaceful island and temples.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 6</p>
+            <p><strong>Estimated Budget:</strong> ₹5,50,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Uluwatu Temple</li>
+                <li>Seminyak Beach</li>
+                <li>Rice Terraces</li>
+                <li>Balinese Dance</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('Thailand')">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.w960whBNZWpuuMp9NuedfQHaE7?rs=1&pid=ImgDetMain&o=7&rm=3">
+        <h3>Thailand</h3>
+        <p>Temples and nightlife.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 5</p>
+            <p><strong>Estimated Budget:</strong> ₹4,50,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Bangkok Temples</li>
+                <li>Phuket Beaches</li>
+                <li>Chiang Mai Night Market</li>
+                <li>Thai Street Food</li>
+            </ul>
+        </div>
+    </div>
+
+
+
+
+</div>
+
+<h2 class="section">🇮🇳 Domestic Places (India)</h2>
+
+<div class="places">
+
+    <!-- DOMESTIC 10 -->
+    <div class="box" onclick="showTravel('Agra')">
+        <img src="https://travelogyindia.b-cdn.net/blog/wp-content/uploads/2019/07/tajmahal-1.jpg">
+        <h3>Agra</h3>
+        <p>Home of Taj Mahal.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 3</p>
+            <p><strong>Estimated Budget:</strong> ₹20,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Taj Mahal</li>
+                <li>Agra Fort</li>
+                <li>Mehtab Bagh</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('Kerala')">
+        <img src="https://www.indiaholidaymall.com/images/blog/The-Magical-Backwaters-of-Kerala.jpg">
+        <h3>Kerala</h3>
+        <p>Backwaters and greenery.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 7</p>
+            <p><strong>Estimated Budget:</strong> ₹30,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Houseboat Cruise</li>
+                <li>Alleppey Backwaters</li>
+                <li>Munnar Tea Gardens</li>
+                <li>Kerala Cuisine</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('Manali')">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.woKEn6oHJJUjNHJNJJc8UwHaE8?rs=1&pid=ImgDetMain&o=7&rm=3">
+        <h3>Manali</h3>
+        <p>Snow mountains and adventure.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 5</p>
+            <p><strong>Estimated Budget:</strong> ₹25,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Rohtang Pass</li>
+                <li>Solang Valley</li>
+                <li>Hadimba Temple</li>
+                <li>River Rafting</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('Jaipur')">
+        <img src="https://www.travelandleisure.com/thmb/0CP3JWdU_EFnS4c5v8VtLekXb-Q=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/TAL-hawa-mahal-TODOJAIPUR1023-034e1287d12d453fab6d236e8cf7e982.jpg">
+        <h3>Jaipur</h3>
+        <p>The Pink City.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 4</p>
+            <p><strong>Estimated Budget:</strong> ₹30,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Hawa Mahal</li>
+                <li>Jantar Mantar</li>
+                <li>City Palace</li>
+                <li>Birla Temple</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('Kashmir')">
+        <img src="https://www.nativeplanet.com/img/2021/04/kashmirvalley-1618402517.jpg">
+        <h3>Kashmir</h3>
+        <p>Heaven on Earth.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 6</p>
+            <p><strong>Estimated Budget:</strong> ₹35,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Dal Lake</li>
+                <li>Shikara Ride</li>
+                <li>Gulmarg Skiing</li>
+                <li>Pahalgam Trek</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('Ladakh')">
+        <img src="https://static.vecteezy.com/system/resources/previews/011/834/672/large_2x/beautiful-view-of-road-to-city-with-mountain-and-sky-background-in-leh-ladakh-northern-india-photo.jpg">
+        <h3>Ladakh</h3>
+        <p>High mountains and lakes.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 7</p>
+            <p><strong>Estimated Budget:</strong> ₹40,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Pangong Lake</li>
+                <li>Khardung La Pass</li>
+                <li>Leh Palace</li>
+                <li>Monastery Visits</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('Ooty')">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.aJ9iR_IlDYF5DKJJbN9W4AHaEO?rs=1&pid=ImgDetMain&o=7&rm=3">
+        <h3>Ooty</h3>
+        <p>Beautiful hill station.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 4</p>
+            <p><strong>Estimated Budget:</strong> ₹25,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Botanical Gardens</li>
+                <li>Ooty Lake</li>
+                <li>Doddabetta Peak</li>
+                <li>Tea Plantations</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('Mysore')">
+        <img src="https://th.bing.com/th/id/OIP.trbqioIV1xlAsw6GZrwswgHaE0?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3">
+        <h3>Mysore</h3>
+        <p>Famous for Mysore Palace.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 3</p>
+            <p><strong>Estimated Budget:</strong> ₹20,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Mysore Palace</li>
+                <li>Chamundi Hill</li>
+                <li>Brindavan Gardens</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('Kodaikanal')">
+        <img src="https://static2.tripoto.com/media/filter/nl/img/141278/TripDocument/1461318734_9977554576_1326fef66f_b.jpg">
+        <h3>Kodaikanal</h3>
+        <p>Hill station with lake views.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 4</p>
+            <p><strong>Estimated Budget:</strong> ₹25,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Kodai Lake</li>
+                <li>Coaker's Walk</li>
+                <li>Pillar Rocks</li>
+                <li>Green Valley View</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box" onclick="showTravel('Goa')">
+        <img src="https://th.bing.com/th/id/OIP.4TQVKBd2XNTCScPADYbxcQHaEK?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3">
+        <h3>Goa</h3>
+        <p>Beaches and nightlife.</p>
+        <div class="budget-info">
+            <p><strong>Total Days:</strong> 5</p>
+            <p><strong>Estimated Budget:</strong> ₹30,000</p>
+            <p><strong>Activities:</strong></p>
+            <ul>
+                <li>Baga Beach</li>
+                <li>Fort Aguada</li>
+                <li>Old Goa Churches</li>
+                <li>Night Clubs</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+<!-- Travel Expense Popup -->
+<div id="travelBox" class="travel-box">
+    <div class="travel-content">
+        <span class="close-btn" onclick="closeTravel()">&times;</span>
+        <h2 id="placeName"></h2>
+        <ul id="travelDetails"></ul>
+    </div>
+</div>
+
+<script>
+const travelData = {
+    "Paris": {flight: 250000, local: 30000, hotel: 100000},
+    "London": {flight: 270000, local: 40000, hotel: 120000},
+    "New York": {flight: 300000, local: 50000, hotel: 150000},
+    "Tokyo": {flight: 320000, local: 50000, hotel: 180000},
+    "Dubai": {flight: 180000, local: 30000, hotel: 100000},
+    "Rome": {flight: 250000, local: 30000, hotel: 100000},
+    "Switzerland": {flight: 350000, local: 50000, hotel: 200000},
+    "Maldives": {flight: 300000, local: 40000, hotel: 160000},
+    "Singapore": {flight: 220000, local: 30000, hotel: 100000},
+    "Bali": {flight: 280000, local: 40000, hotel: 150000},
+    "Thailand": {flight: 200000, local: 35000, hotel: 120000},
+
+    "Agra": {flight: 5000, local: 5000, hotel: 10000},
+    "Kerala": {flight: 8000, local: 7000, hotel: 15000},
+    "Manali": {flight: 7000, local: 6000, hotel: 12000},
+    "Jaipur": {flight: 6000, local: 6000, hotel: 15000},
+    "Kashmir": {flight: 10000, local: 8000, hotel: 17000},
+    "Ladakh": {flight: 12000, local: 10000, hotel: 18000},
+    "Ooty": {flight: 6000, local: 5000, hotel: 14000},
+    "Mysore": {flight: 5000, local: 5000, hotel: 10000},
+    "Kodaikanal": {flight: 7000, local: 6000, hotel: 12000},
+    "Goa": {flight: 8000, local: 7000, hotel: 10000}
+};
+
+function showTravel(place) {
+    const data = travelData[place];
+    const total = data.flight + data.local + data.hotel;
+    document.getElementById("placeName").innerText = "Travel Expenses - " + place;
+    document.getElementById("travelDetails").innerHTML = `
+        <li>✈ Flight: ₹${data.flight.toLocaleString()}</li>
+        <li>🚌 Local Travel: ₹${data.local.toLocaleString()}</li>
+        <li>🏨 Hotel: ₹${data.hotel.toLocaleString()}</li>
+        <li><strong>Total: ₹${total.toLocaleString()}</strong></li>
+    `;
+    document.getElementById("travelBox").style.display = "block";
+}
+
+function closeTravel() {
+    document.getElementById("travelBox").style.display = "none";
+}
+window.onload = function() {
+    const place = localStorage.getItem("selectedPlace");
+    document.getElementById("placeName").textContent = place;
+}
+// SEARCH FUNCTION
+function searchPlaces() {
+
+  let input = document.getElementById("searchInput").value.toLowerCase();
+
+  let places = document.getElementsByClassName("box");
+
+  for (let i = 0; i < places.length; i++) {
+
+    let title = places[i].getElementsByTagName("h3")[0].innerText.toLowerCase();
+
+    if (title.includes(input)) {
+      places[i].style.display = "block";
+    } else {
+      places[i].style.display = "none";
+    }
+
+  }
+
+}
+</script>
+
+</body>
+</html>

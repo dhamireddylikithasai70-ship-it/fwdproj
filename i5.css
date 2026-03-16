@@ -1,0 +1,13 @@
+body{
+font-family:Arial;
+text-align:center;
+background:lavender;
+}
+
+.help{
+margin-top:80px;
+background:white;
+display:inline-block;
+padding:30px;
+border-radius:10px;
+}

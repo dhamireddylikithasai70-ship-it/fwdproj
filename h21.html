@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>media</title>
+
+    </head>
+    <style>
+        .box{
+            background-color:purple;
+                color: black;
+                padding :20px;
+                text-align: center;
+                height: 150px;
+                width: 200px;
+    
+        }
+        
+        @media (orientation: landscape){
+        .box{
+            color: blue;
+            background-color: yellowgreen;
+            border-radius: 50%;
+            box-shadow: 3px 5px 5px red;
+    
+                  
+        }}
+        @media print{
+            .box{
+               color: yellowgreen;
+               background-color: magenta;
+            }
+        }
+    </style>
+    <body>
+        <div class="box">
+        <h2>Media Query Width Features</h2>
+        <p>Resize the browser window to see the background color change.</p>
+</div>
+    </body>
+</html>

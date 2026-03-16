@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title text-align ="center">
+            application form
+        </title>
+        <link rel = "stylesheet" href ="h16.css">
+    </head>
+    <body class ="body">
+        <form>
+            <h2 > student admission form</h2>
+            <fieldset>
+                <legend>
+                    personal information
+                </legend>
+                <label> full name</label>
+                <input type ="text" placeholder="enter your name">
+                <br> <br>
+                <label> email address</label>
+                <input type ="email"  placeholder ="enter your email">
+                <br> <br>
+                <label> phone number </label>
+                <input type ="tel"  placeholder ="enter your phone number">
+                <br> <br>
+                <label> date of birth</label>
+                <input type ="date"  placeholder ="enter your date of birth">
+                <br> <br>
+
+                <label> file</label>
+                <input type ="file" placeholder ="upload your documents">
+                <br> <br>
+                <label> parent/guardian name</label>
+                <input type ="text" placeholder ="enter your parent/guardian ">
+                <br> <br>
+                <label> password</label>
+                <input type ="password" placeholder ="enter your password">
+                <br> <br>
+                <label> age </label>
+                <input type ="number" placeholder ="enter your age">
+                <br> <br>
+                
+                
+
+            </fieldset>
+      
+       
+        <fieldset>
+            <legend>
+                academic information
+            </legend>
+            <label> previous school name</label>
+            <input type ="text" placeholder="enter your previous school name">
+            <br> <br>
+            <label> select </label>
+            <input type ="text" list ="branches" placeholder =" branch">
+            <select>
+                
+
+                <option >ece</option>
+                <option >cse</option>
+                <option >mech</option>
+                <option >civil</option>
+                <option >IT</option>
+            </select>
+            <br>
+            <br>
+            <label>
+                branch
+            </label>
+            <input type ="text" list ="branches" placeholder ="select your branch">
+            <datalist id ="branches">
+                <option >ece</option>
+                <option >cse</option>
+                <option >mech</option>
+                <option >civil</option>
+                <option >IT</option>
+                </datalist>
+                <br><br>
+                <label> percentage </label>
+                <input type ="range" min ="0" max ="50">
+                <br> <br>
+
+        </fieldset>
+        <fieldset>
+            <legend> preferences</legend>
+            <label> gender</label>
+            <input type ="radio" name ="gender">female
+            <input type ="radio" name ="gender">male
+            <br> <br>
+            <label> languages</label>
+            <input type ="checkbox">english
+            <input type ="checkbox">hindi
+            <input type ="checkbox">telugu
+            <br> <br>
+            <label> hobbies</label>
+            <input type ="checkbox">reading
+            <input type ="checkbox">sports
+            <input type ="checkbox">music
+            <br> <br>
+            <label> comments</label>
+            <textarea placeholder ="enter your comments"></textarea>
+            <br> <br>
+        </fieldset>
+        <input type ="submit" value ="submit">
+        <input type ="reset" value ="reset">
+        </form>
+    </body>
+</html>

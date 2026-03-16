@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Top Tourist Places Slider</title>
+<style>
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Full screen slider */
+body, html {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* Slider container */
+.slider {
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+}
+
+/* Images */
+.slider img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+    transition: opacity 1s ease-in-out; /* slower fade */
+    opacity: 0;
+}
+
+/* Active image */
+.slider img.active {
+    opacity: 1;
+}
+
+/* Place name text (always visible) */
+.place-name {
+    position: absolute;
+    bottom: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0,0,0,0.5);
+    color: #fff;
+    padding: 15px 30px;
+    font-size: 40px;
+    border-radius: 10px;
+    pointer-events: none; /* so clicks pass through */
+}
+
+/* Navigation arrows */
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 50px;
+    color: black;
+    background: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    user-select: none;
+    border-radius: 5px;
+}
+
+.arrow.left { left: 20px; }
+.arrow.right { right: 20px; }
+
+</style>
+</head>
+<body>
+
+<div class="slider">
+    <span class="arrow left">&#10094;</span>
+    <span class="arrow right">&#10095;</span>
+    <div class="place-name"></div>
+</div>
+
+<script>
+const slider = document.querySelector('.slider');
+const placeNameDiv = document.querySelector('.place-name');
+const leftArrow = document.querySelector('.arrow.left');
+const rightArrow = document.querySelector('.arrow.right');
+
+/* Place Data */
+const places = [
+    {name: "Paris", img:"https://i.pinimg.com/1200x/21/06/55/2106558ee01ba951864f63464573f2b2.jpg"},
+    {name: "London", img:"https://i.pinimg.com/1200x/29/7d/46/297d4615eaef59957f7e5e8c45e8ff43.jpg"},
+    {name: "New York", img:"https://i.pinimg.com/1200x/d5/bd/58/d5bd58588dd4d10382a0b4d8445bf283.jpg"},
+    {name: "Tokyo", img:"https://i.pinimg.com/1200x/55/c4/72/55c4725316b88a2d23cf81bb484135d9.jpg"},
+    {name: "Dubai", img:"https://i.pinimg.com/736x/66/bc/8e/66bc8ea46268f6d436f41e33796c7a44.jpg"},
+    {name: "Rome", img:"https://i.pinimg.com/1200x/67/f9/bf/67f9bf0922991770818b088485fe353f.jpg"},
+    {name: "Switzerland", img:"https://i.pinimg.com/1200x/c2/26/e3/c226e3fad5203d336453d9cf0b6d3b0c.jpg"},
+    {name: "Maldives", img:"https://i.pinimg.com/1200x/2d/bd/3e/2dbd3e8fb73e347212fa0191fa2e99b5.jpg"},
+    {name: "Singapore", img:"https://i.pinimg.com/1200x/73/91/38/739138c1766031d708c9677a5f020fcc.jpg"},
+    {name: "Bali", img:"https://i.pinimg.com/1200x/7f/7e/a1/7f7ea1ab4e73088d97536b754c4da7cd.jpg"},
+    {name: "Thailand", img:"https://i.pinimg.com/1200x/f0/16/1e/f0161e6fed31ede16218751fdfb988ca.jpg"},
+    {name: "Agra", img:"https://i.pinimg.com/736x/0e/56/15/0e5615c79628a17f86b25bc805b63167.jpg"},
+    {name: "Kerala", img:"https://i.pinimg.com/1200x/2d/d9/61/2dd9618d38379eb82ce6dcbdd5788493.jpg"},
+    {name: "Manali", img:"https://i.pinimg.com/736x/0b/14/b2/0b14b263038ad8d42e722f649b6dca23.jpg"},
+    {name: "Jaipur", img:"https://tse1.mm.bing.net/th/id/OIP.qWz-luJCpSAIOp0t9doRSwHaEK?w=1920&h=1080&rs=1&pid=ImgDetMain&o=7&rm=3"},
+    {name: "Kashmir", img:"https://i.pinimg.com/736x/d5/2e/cf/d52ecfd45a5e7e8b8c05c8638375b72c.jpg"},
+    {name: "Ladakh", img:"https://i.pinimg.com/736x/f5/95/2f/f5952fd3ac101bfbc21320b4110c3a6a.jpg"},
+    {name: "Ooty", img:"https://i.pinimg.com/736x/e0/e9/d9/e0e9d93196c666cd478201ccb04c5e65.jpg"},
+    {name: "Mysore", img:"https://i.pinimg.com/1200x/55/9e/00/559e007dd6d1899a3f08e6872b6ca826.jpg"},
+    {name: "Kodaikanal", img:"https://i.pinimg.com/1200x/b7/22/99/b72299e634ba3c07d47a1b0ab3628c75.jpg"},
+    {name: "Goa", img:"https://i.pinimg.com/1200x/d9/ad/59/d9ad5911ab6b224a94af3823bc508d0d.jpg"},
+];
+
+/* Create image elements */
+places.forEach((p, i) => {
+    const img = document.createElement('img');
+    img.src = p.img;
+    img.dataset.place = p.name;
+    if(i===0) img.classList.add('active');
+    slider.appendChild(img);
+});
+
+/* Slider Logic */
+let current = 0;
+const images = document.querySelectorAll('.slider img');
+
+function updateSlider() {
+    images.forEach((img,i) => img.classList.toggle('active', i===current));
+    placeNameDiv.innerText = images[current].dataset.place;
+}
+
+/* Arrow navigation */
+leftArrow.addEventListener('click', () => {
+    current = (current - 1 + images.length) % images.length;
+    updateSlider();
+});
+
+rightArrow.addEventListener('click', () => {
+    current = (current + 1) % images.length;
+    updateSlider();
+});
+
+/* Initialize first */
+updateSlider();
+
+/* Auto-slide every 3 seconds (3000 ms) */
+setInterval(() => {
+    current = (current + 1) % images.length;
+    updateSlider();
+}, 3000);
+</script>
+
+</body>
+</html>

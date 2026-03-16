@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>media queries</title>
+    </head>
+    <style>
+        .box{
+          background-color:purple;
+            color: black;
+            padding :20px;
+            text-align: center;
+            border-radius: 50%;
+            font-size: 40px;
+        }/*
+        @media all{
+            h2{
+                color: red;
+                background-color: lightpink;
+            }
+        }
+        
+                   @media screen  (max-width: 450px){ 
+            h2{
+                color:orange;
+                background-color: lime;
+            }
+        }*/
+        @media print{
+            h2{
+               color: yellowgreen;
+               background-color: magenta;
+            }
+        }
+        @media screen  (min-width: 451px) and (max-width: 800px){ 
+           .box{
+                color: blue;
+                background-color: lightblue;
+            }
+        }
+         @media screen  (min-width: 801px){ 
+            .box{
+                color: green;
+                background-color: lightgreen;
+            }
+        }
+    </style>
+    <body class ="body">
+        
+<h2>Media Query Width Features</h2>
+<p>Resize the browser window to see the background color change.</p>
+
+<div class="box">
+  Resize the screen<br>
+  Color changes using media queries
+</div>
+    </body>
+</html>

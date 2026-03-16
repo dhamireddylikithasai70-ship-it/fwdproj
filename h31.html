@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <body>
+    <script>
+        let numbers=[10,2,30,40,50];
+        console.log(numbers[2]);
+        numbers.pop(2);
+        console.log(numbers);
+        numbers.forEach(function(num){
+            console.log(num);
+        });
+  //arrow function
+  numbers.forEach((num)=>{
+    console.log(num);
+  });
+  //displayin with index
+  numbers.forEach(function(num,index){
+    console.log(index +":" + num);
+  });
+  let name ="likitha";
+  function print(name){
+    console.log("hello " + name);
+
+  }
+  print(name);
+const message = function(){
+    console.log("welcome to javascript");
+}
+message();
+let x = 9;
+        let y = 5;
+
+        const add = (a, b) => {
+            console.log(a + b);
+        };
+
+        add(x, y);
+        console.log(sub(30,40));
+        const sub = (a, b) => {
+            return a - b;
+        };
+        </script>
+</body>
+</html>
